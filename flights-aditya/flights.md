@@ -1,7 +1,7 @@
 # Flight Tracker
 
 _Auto-updated from forwarded emails._
-_Last updated: 11/22/2026, 4:53:49 PM ET_
+_Last updated: 12/5/2026, 2:20:55 AM ET_
 
 ## Upcoming flights
 
@@ -240,6 +240,16 @@ _Last updated: 11/22/2026, 4:53:49 PM ET_
 - Source email: Fwd: Your Flight Receipt - ADITYA SOOD 26NOV26
 - Source count: 2 email(s)
 
+### Thu, Dec 17, 2026 — JetBlue Airways (KXONVC)
+- Route: **JFK → SJD**
+- Passenger: Aditya Sood
+- Segments:
+  - Thu, Dec 17, 2026 — B6939: JFK 8:29am → SJD 12:45pm
+- Live status: https://www.flightaware.com/live/flight/JBU939
+- Notes: Departs JFK Terminal 5. Main Base fare.
+- Source email: JetBlue booking confirmation for ADITYA  SOOD - KXONVC
+- Source count: 1 email(s)
+
 ### Thu, Feb 11, 2027 — American Airlines (KGXIPS)
 - Route: **JFK → DEL**
 - Passenger: Chhaya Arora
@@ -293,6 +303,7 @@ _Last updated: 11/22/2026, 4:53:49 PM ET_
 - Sat, Sep 26, 2026: JFK→ONT (SEYVFP)
 - Thu, Nov 26, 2026: JFK→DEL (HX8VFV)
 - Sat, Dec 12, 2026: DEL→JFK (HX8VFV)
+- Thu, Dec 17, 2026: JFK→SJD (KXONVC)
 - Thu, Feb 11, 2027: JFK→DEL (KGXIPS)
 - Mon, Feb 15, 2027: JAI→JFK (8V8RN9)
 - Mon, Feb 15, 2027: JAI→JFK (8VAU93)
