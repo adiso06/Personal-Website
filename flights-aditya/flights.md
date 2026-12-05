@@ -1,7 +1,7 @@
 # Flight Tracker
 
 _Auto-updated from forwarded emails._
-_Last updated: 12/5/2026, 2:20:55 AM ET_
+_Last updated: 12/5/2026, 2:20:59 AM ET_
 
 ## Upcoming flights
 
@@ -250,6 +250,16 @@ _Last updated: 12/5/2026, 2:20:55 AM ET_
 - Source email: JetBlue booking confirmation for ADITYA  SOOD - KXONVC
 - Source count: 1 email(s)
 
+### Sun, Dec 20, 2026 — JetBlue Airways (KXONVC)
+- Route: **SJD → JFK**
+- Passenger: Aditya Sood
+- Segments:
+  - Sun, Dec 20, 2026 — B6938: SJD 2:05pm → JFK 9:30pm
+- Live status: https://www.flightaware.com/live/flight/JBU938
+- Notes: Departs SJD Terminal 2. Main Base fare.
+- Source email: JetBlue booking confirmation for ADITYA  SOOD - KXONVC
+- Source count: 1 email(s)
+
 ### Thu, Feb 11, 2027 — American Airlines (KGXIPS)
 - Route: **JFK → DEL**
 - Passenger: Chhaya Arora
@@ -289,6 +299,7 @@ _Last updated: 12/5/2026, 2:20:55 AM ET_
 - JFK ↔ DEL: Fri, Sep 25, 2026 JFK→DEL (OUXMOV) + Sat, Oct 3, 2026 DEL→JFK (WQPZZY)
 - LGA ↔ FCA: Wed, Sep 30, 2026 LGA→FCA (HUTKJH) + Sun, Oct 4, 2026 FCA→LGA (HUTKJH)
 - LGA ↔ OKC: Fri, Oct 23, 2026 LGA→OKC (IPAKBF) + Sun, Oct 25, 2026 OKC→LGA (IPAKBF)
+- JFK ↔ SJD: Thu, Dec 17, 2026 JFK→SJD (KXONVC) + Sun, Dec 20, 2026 SJD→JFK (KXONVC)
 
 ## Flights without a detected return leg
 
@@ -303,7 +314,6 @@ _Last updated: 12/5/2026, 2:20:55 AM ET_
 - Sat, Sep 26, 2026: JFK→ONT (SEYVFP)
 - Thu, Nov 26, 2026: JFK→DEL (HX8VFV)
 - Sat, Dec 12, 2026: DEL→JFK (HX8VFV)
-- Thu, Dec 17, 2026: JFK→SJD (KXONVC)
 - Thu, Feb 11, 2027: JFK→DEL (KGXIPS)
 - Mon, Feb 15, 2027: JAI→JFK (8V8RN9)
 - Mon, Feb 15, 2027: JAI→JFK (8VAU93)
