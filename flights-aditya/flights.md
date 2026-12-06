@@ -1,7 +1,7 @@
 # Flight Tracker
 
 _Auto-updated from forwarded emails._
-_Last updated: 12/6/2026, 12:01:38 PM ET_
+_Last updated: 12/6/2026, 12:01:43 PM ET_
 
 ## Upcoming flights
 
@@ -261,6 +261,17 @@ _Last updated: 12/6/2026, 12:01:38 PM ET_
 - Source email: Your United Airlines booking confirmation –  C492M7
 - Source count: 1 email(s)
 
+### Sun, Dec 20, 2026 — United Airlines (C492M7)
+- Route: **SJD → LGA**
+- Passenger: Aditya Sood
+- Segments:
+  - Sun, Dec 20, 2026 — UA2103: SJD 12:49 PM → IAH 4:23 PM
+  - Sun, Dec 20, 2026 — UA1476: IAH 6:15 PM → LGA 10:44 PM
+- Live status: https://www.flightaware.com/live/flight/UAL2103 | https://www.flightaware.com/live/flight/UAL1476
+- Notes: This conflicts with the existing SJD to JFK booking on JetBlue B6938 for December 20 and may be its replacement.
+- Source email: Your United Airlines booking confirmation –  C492M7
+- Source count: 1 email(s)
+
 ### Sun, Dec 20, 2026 — JetBlue Airways (KXONVC)
 - Route: **SJD → JFK**
 - Passenger: Aditya Sood
@@ -311,6 +322,7 @@ _Last updated: 12/6/2026, 12:01:38 PM ET_
 - LGA ↔ FCA: Wed, Sep 30, 2026 LGA→FCA (HUTKJH) + Sun, Oct 4, 2026 FCA→LGA (HUTKJH)
 - LGA ↔ OKC: Fri, Oct 23, 2026 LGA→OKC (IPAKBF) + Sun, Oct 25, 2026 OKC→LGA (IPAKBF)
 - JFK ↔ SJD: Thu, Dec 17, 2026 JFK→SJD (KXONVC) + Sun, Dec 20, 2026 SJD→JFK (KXONVC)
+- LGA ↔ SJD: Fri, Dec 18, 2026 LGA→SJD (C492M7) + Sun, Dec 20, 2026 SJD→LGA (C492M7)
 
 ## Flights without a detected return leg
 
@@ -325,7 +337,6 @@ _Last updated: 12/6/2026, 12:01:38 PM ET_
 - Sat, Sep 26, 2026: JFK→ONT (SEYVFP)
 - Thu, Nov 26, 2026: JFK→DEL (HX8VFV)
 - Sat, Dec 12, 2026: DEL→JFK (HX8VFV)
-- Fri, Dec 18, 2026: LGA→SJD (C492M7)
 - Thu, Feb 11, 2027: JFK→DEL (KGXIPS)
 - Mon, Feb 15, 2027: JAI→JFK (8V8RN9)
 - Mon, Feb 15, 2027: JAI→JFK (8VAU93)
