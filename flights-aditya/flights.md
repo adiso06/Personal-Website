@@ -1,7 +1,7 @@
 # Flight Tracker
 
 _Auto-updated from forwarded emails._
-_Last updated: 12/5/2026, 2:21:02 AM ET_
+_Last updated: 12/6/2026, 12:01:38 PM ET_
 
 ## Upcoming flights
 
@@ -250,6 +250,17 @@ _Last updated: 12/5/2026, 2:21:02 AM ET_
 - Source email: JetBlue booking confirmation for ADITYA  SOOD - KXONVC
 - Source count: 1 email(s)
 
+### Fri, Dec 18, 2026 — United Airlines (C492M7)
+- Route: **LGA → SJD**
+- Passenger: Aditya Sood
+- Segments:
+  - Fri, Dec 18, 2026 — UA334: LGA 9:30 PM → ORD 11:15 PM
+  - Sat, Dec 19, 2026 — UA494: ORD 7:04 AM → SJD 10:58 AM
+- Live status: https://www.flightaware.com/live/flight/UAL334 | https://www.flightaware.com/live/flight/UAL494
+- Notes: New United booking with an overnight connection in Chicago. It overlaps the existing December Cabo trip, whose outbound flight is currently B6939 from JFK to SJD on December 17.
+- Source email: Your United Airlines booking confirmation –  C492M7
+- Source count: 1 email(s)
+
 ### Sun, Dec 20, 2026 — JetBlue Airways (KXONVC)
 - Route: **SJD → JFK**
 - Passenger: Aditya Sood
@@ -314,6 +325,7 @@ _Last updated: 12/5/2026, 2:21:02 AM ET_
 - Sat, Sep 26, 2026: JFK→ONT (SEYVFP)
 - Thu, Nov 26, 2026: JFK→DEL (HX8VFV)
 - Sat, Dec 12, 2026: DEL→JFK (HX8VFV)
+- Fri, Dec 18, 2026: LGA→SJD (C492M7)
 - Thu, Feb 11, 2027: JFK→DEL (KGXIPS)
 - Mon, Feb 15, 2027: JAI→JFK (8V8RN9)
 - Mon, Feb 15, 2027: JAI→JFK (8VAU93)
