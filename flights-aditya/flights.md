@@ -1,7 +1,7 @@
 # Flight Tracker
 
 _Auto-updated from forwarded emails._
-_Last updated: 12/6/2026, 12:01:47 PM ET_
+_Last updated: 12/6/2026, 11:49:56 PM ET_
 
 ## Upcoming flights
 
@@ -250,28 +250,6 @@ _Last updated: 12/6/2026, 12:01:47 PM ET_
 - Source email: JetBlue booking confirmation for ADITYA  SOOD - KXONVC
 - Source count: 1 email(s)
 
-### Fri, Dec 18, 2026 — United Airlines (C492M7)
-- Route: **LGA → SJD**
-- Passenger: Aditya Sood
-- Segments:
-  - Fri, Dec 18, 2026 — UA334: LGA 9:30 PM → ORD 11:15 PM
-  - Sat, Dec 19, 2026 — UA494: ORD 7:04 AM → SJD 10:58 AM
-- Live status: https://www.flightaware.com/live/flight/UAL334 | https://www.flightaware.com/live/flight/UAL494
-- Notes: New United booking with an overnight connection in Chicago. It overlaps the existing December Cabo trip, whose outbound flight is currently B6939 from JFK to SJD on December 17.
-- Source email: Your United Airlines booking confirmation –  C492M7
-- Source count: 1 email(s)
-
-### Sun, Dec 20, 2026 — United Airlines (C492M7)
-- Route: **SJD → LGA**
-- Passenger: Aditya Sood
-- Segments:
-  - Sun, Dec 20, 2026 — UA2103: SJD 12:49 PM → IAH 4:23 PM
-  - Sun, Dec 20, 2026 — UA1476: IAH 6:15 PM → LGA 10:44 PM
-- Live status: https://www.flightaware.com/live/flight/UAL2103 | https://www.flightaware.com/live/flight/UAL1476
-- Notes: This conflicts with the existing SJD to JFK booking on JetBlue B6938 for December 20 and may be its replacement.
-- Source email: Your United Airlines booking confirmation –  C492M7
-- Source count: 1 email(s)
-
 ### Sun, Dec 20, 2026 — JetBlue Airways (KXONVC)
 - Route: **SJD → JFK**
 - Passenger: Aditya Sood
@@ -322,7 +300,6 @@ _Last updated: 12/6/2026, 12:01:47 PM ET_
 - LGA ↔ FCA: Wed, Sep 30, 2026 LGA→FCA (HUTKJH) + Sun, Oct 4, 2026 FCA→LGA (HUTKJH)
 - LGA ↔ OKC: Fri, Oct 23, 2026 LGA→OKC (IPAKBF) + Sun, Oct 25, 2026 OKC→LGA (IPAKBF)
 - JFK ↔ SJD: Thu, Dec 17, 2026 JFK→SJD (KXONVC) + Sun, Dec 20, 2026 SJD→JFK (KXONVC)
-- LGA ↔ SJD: Fri, Dec 18, 2026 LGA→SJD (C492M7) + Sun, Dec 20, 2026 SJD→LGA (C492M7)
 
 ## Flights without a detected return leg
 
