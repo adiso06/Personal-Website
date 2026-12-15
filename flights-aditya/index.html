@@ -60,7 +60,7 @@
   <header class="flex justify-between items-center mb-6 md:mb-10">
     <div>
       <h1 class="text-xl md:text-2xl font-bold tracking-tight text-c-text">Flight Tracker</h1>
-      <p class="text-c-dim text-[10px] md:text-xs font-mono mt-1">Updated 12/6/2026, 11:49:58 PM ET</p>
+      <p class="text-c-dim text-[10px] md:text-xs font-mono mt-1">Updated 12/14/2026, 7:48:25 PM ET</p>
     </div>
     <div class="flex items-center gap-3 md:gap-4">
       <button onclick="toggleTheme()" class="theme-toggle bg-c-btn" aria-label="Toggle theme">
@@ -73,167 +73,23 @@
   <main>
     <div id="upcoming-trips">
       
-    <section class="mb-10 js-trip" data-last-date="2026-12-12" data-sort-key="2026-11-26T18:00">
-      <div class="sticky top-0 z-10 backdrop-blur-md bg-c-sticky border-b border-c-line py-3 md:py-4 mb-4 md:mb-6 -mx-4 px-4 flex justify-between items-baseline gap-2">
-        <div class="flex items-baseline flex-wrap gap-y-1">
-          <h2 class="text-xl md:text-2xl font-bold tracking-tight text-c-text uppercase">DEL</h2>
-          <span class="js-trip-done text-[10px] font-bold uppercase tracking-wider text-c-dim border border-c-badge rounded-full px-2 py-0.5 ml-3 hidden">Done</span><span class="text-xs text-c-muted ml-2">16 nights</span>
-        </div>
-        <span class="font-mono text-[10px] md:text-xs text-c-dim uppercase tracking-widest border border-c-badge rounded-full px-2 md:px-3 py-1 whitespace-nowrap">Nov 26 – Dec 12</span>
-      </div>
-      <div class="bg-c-seg rounded-2xl p-4 md:p-6">
-        
-      <div class="relative pl-6 pb-4 js-leg" data-depart-date="2026-11-26" data-dot-kind="trip" data-sort-key="2026-11-26T18:00">
-        <div class="absolute left-[3px] top-4 bottom-0 w-0.5 bg-c-line js-leg-line "></div>
-        <div class="absolute left-0 top-2 w-2 h-2 rounded-full js-leg-dot bg-gray-400"></div>
-        
-    <article class="card rounded-2xl overflow-hidden shadow-lg transition hover:shadow-xl group js-flight-card opacity-70" data-depart-date="2026-11-26" data-sort-key="2026-11-26T18:00">
-      <div class="p-4 md:p-6 relative overflow-hidden">
-        <div class="js-next-pill absolute top-0 right-0 bg-blue-500 text-white text-[10px] font-bold px-3 py-1 rounded-bl-xl uppercase tracking-wider hidden">Next Up</div>
-        <div class="js-completed-pill absolute top-0 right-0 text-c-dim text-[10px] font-bold px-3 py-1 uppercase tracking-wider ">Completed</div>
-
-        <div class="flex items-start gap-3 mb-4">
-          <div class="w-9 h-9 md:w-10 md:h-10 rounded-full bg-red-700 flex items-center justify-center text-white font-bold text-lg shadow-lg shrink-0">D</div>
-          <div class="flex-1 min-w-0">
-            <div class="flex justify-between items-start gap-2">
-              <div class="min-w-0">
-                <h2 class="text-base md:text-lg font-bold text-c-text leading-tight">JFK <span class="text-c-dim mx-1">&#9992;</span> DEL</h2>
-                <button onclick="navigator.clipboard.writeText('HX8VFV');this.querySelector('.copied').style.display='inline';this.querySelector('.label').style.display='none';setTimeout(()=>{this.querySelector('.copied').style.display='none';this.querySelector('.label').style.display='inline'},1500)" class="text-blue-500 text-sm font-medium hover:underline cursor-pointer transition inline-flex items-center gap-1">
-        <span class="label">Delta Air Lines &bull; HX8VFV</span>
-        <span class="copied text-green-500" style="display:none">Copied!</span>
-        <svg class="w-3.5 h-3.5 opacity-40" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
-       </button>
-              </div>
-              <div class="text-right shrink-0">
-                <div class="text-lg md:text-2xl font-bold text-c-text whitespace-nowrap">Thu, Nov 26</div>
-                <div class="js-relative-time text-xs font-mono mt-0.5 text-c-dim">10 days ago</div>
-              </div>
-            </div>
-            
-          </div>
-        </div>
-
-        <div class="bg-c-seg rounded-xl p-2.5 md:p-4">
-          
-      <div class="flex items-center justify-between gap-2 py-2 border-b border-c-seg last:border-0">
-        <div class="flex items-center gap-2 min-w-0">
-          <div class="text-xs font-mono text-c-muted bg-c-bg2 px-1.5 py-0.5 rounded">5994</div>
-          <span class="font-bold text-c-text">JFK</span>
-          <span class="text-c-dim">&rarr;</span>
-          <span class="font-bold text-c-text">LHR</span>
-        </div>
-        <div class="text-xs md:text-sm text-c-muted whitespace-nowrap">
-          6:00p - 6:20a
-        </div>
-      </div>
-          <div class="flex items-center gap-2 py-1.5 pl-2">
-            <svg class="w-3 h-3 text-c-dim" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-            <span class="text-xs font-mono text-c-dim">12h 30m layover at LHR</span>
-          </div>
-      <div class="flex items-center justify-between gap-2 py-2 border-b border-c-seg last:border-0">
-        <div class="flex items-center gap-2 min-w-0">
-          <div class="text-xs font-mono text-c-muted bg-c-bg2 px-1.5 py-0.5 rounded">5947</div>
-          <span class="font-bold text-c-text">LHR</span>
-          <span class="text-c-dim">&rarr;</span>
-          <span class="font-bold text-c-text">DEL</span>
-        </div>
-        <div class="text-xs md:text-sm text-c-muted whitespace-nowrap">
-          6:50p - 9:00a
-        </div>
-      </div>
-        </div>
-
-        
-      </div>
-    </article>
-  
-      </div>
-      <div class="relative pl-6 pb-4 js-leg" data-depart-date="2026-12-12" data-dot-kind="trip" data-sort-key="2026-12-12T05:10">
-        <div class="absolute left-[3px] top-4 bottom-0 w-0.5 bg-c-line js-leg-line hidden"></div>
-        <div class="absolute left-0 top-2 w-2 h-2 rounded-full js-leg-dot bg-blue-500 shadow-[0_0_8px_rgba(59,130,246,0.5)]"></div>
-        
-    <article class="card rounded-2xl overflow-hidden shadow-lg transition hover:shadow-xl group js-flight-card " data-depart-date="2026-12-12" data-sort-key="2026-12-12T05:10">
-      <div class="p-4 md:p-6 relative overflow-hidden">
-        <div class="js-next-pill absolute top-0 right-0 bg-blue-500 text-white text-[10px] font-bold px-3 py-1 rounded-bl-xl uppercase tracking-wider ">Next Up</div>
-        <div class="js-completed-pill absolute top-0 right-0 text-c-dim text-[10px] font-bold px-3 py-1 uppercase tracking-wider hidden">Completed</div>
-
-        <div class="flex items-start gap-3 mb-4">
-          <div class="w-9 h-9 md:w-10 md:h-10 rounded-full bg-red-700 flex items-center justify-center text-white font-bold text-lg shadow-lg shrink-0">D</div>
-          <div class="flex-1 min-w-0">
-            <div class="flex justify-between items-start gap-2">
-              <div class="min-w-0">
-                <h2 class="text-base md:text-lg font-bold text-c-text leading-tight">DEL <span class="text-c-dim mx-1">&#9992;</span> JFK</h2>
-                <button onclick="navigator.clipboard.writeText('HX8VFV');this.querySelector('.copied').style.display='inline';this.querySelector('.label').style.display='none';setTimeout(()=>{this.querySelector('.copied').style.display='none';this.querySelector('.label').style.display='inline'},1500)" class="text-blue-500 text-sm font-medium hover:underline cursor-pointer transition inline-flex items-center gap-1">
-        <span class="label">Delta Air Lines &bull; HX8VFV</span>
-        <span class="copied text-green-500" style="display:none">Copied!</span>
-        <svg class="w-3.5 h-3.5 opacity-40" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
-       </button>
-              </div>
-              <div class="text-right shrink-0">
-                <div class="text-lg md:text-2xl font-bold text-c-text whitespace-nowrap">Sat, Dec 12</div>
-                <div class="js-relative-time text-xs font-mono mt-0.5 text-yellow-500">in 6 days</div>
-              </div>
-            </div>
-            <div class="mt-1"><span class="text-xs text-c-muted font-mono ml-2">10h 50m total</span></div>
-          </div>
-        </div>
-
-        <div class="bg-c-seg rounded-xl p-2.5 md:p-4">
-          
-      <div class="flex items-center justify-between gap-2 py-2 border-b border-c-seg last:border-0">
-        <div class="flex items-center gap-2 min-w-0">
-          <div class="text-xs font-mono text-c-muted bg-c-bg2 px-1.5 py-0.5 rounded">8337</div>
-          <span class="font-bold text-c-text">DEL</span>
-          <span class="text-c-dim">&rarr;</span>
-          <span class="font-bold text-c-text">CDG</span>
-        </div>
-        <div class="text-xs md:text-sm text-c-muted whitespace-nowrap">
-          5:10a - 10:20a
-        </div>
-      </div>
-          <div class="flex items-center gap-2 py-1.5 pl-2">
-            <svg class="w-3 h-3 text-c-dim" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-            <span class="text-xs font-mono text-c-dim">3h 10m layover at CDG</span>
-          </div>
-      <div class="flex items-center justify-between gap-2 py-2 border-b border-c-seg last:border-0">
-        <div class="flex items-center gap-2 min-w-0">
-          <div class="text-xs font-mono text-c-muted bg-c-bg2 px-1.5 py-0.5 rounded">8745</div>
-          <span class="font-bold text-c-text">CDG</span>
-          <span class="text-c-dim">&rarr;</span>
-          <span class="font-bold text-c-text">JFK</span>
-        </div>
-        <div class="text-xs md:text-sm text-c-muted whitespace-nowrap">
-          1:30p - 4:00p
-        </div>
-      </div>
-        </div>
-
-        
-      </div>
-    </article>
-  
-      </div>
-        
-      </div>
-    </section>
-  
-    <section class="mb-10 js-trip" data-last-date="2026-12-20" data-sort-key="2026-12-17T08:29">
+    <section class="mb-10 js-trip" data-last-date="2026-12-20" data-sort-key="2026-12-18T08:29">
       <div class="sticky top-0 z-10 backdrop-blur-md bg-c-sticky border-b border-c-line py-3 md:py-4 mb-4 md:mb-6 -mx-4 px-4 flex justify-between items-baseline gap-2">
         <div class="flex items-baseline flex-wrap gap-y-1">
           <h2 class="text-xl md:text-2xl font-bold tracking-tight text-c-text uppercase">SJD</h2>
-          <span class="js-trip-done text-[10px] font-bold uppercase tracking-wider text-c-dim border border-c-badge rounded-full px-2 py-0.5 ml-3 hidden">Done</span><span class="text-xs text-c-muted ml-2">3 nights</span>
+          <span class="js-trip-done text-[10px] font-bold uppercase tracking-wider text-c-dim border border-c-badge rounded-full px-2 py-0.5 ml-3 hidden">Done</span><span class="text-xs text-c-muted ml-2">2 nights</span>
         </div>
-        <span class="font-mono text-[10px] md:text-xs text-c-dim uppercase tracking-widest border border-c-badge rounded-full px-2 md:px-3 py-1 whitespace-nowrap">Dec 17 – Dec 20</span>
+        <span class="font-mono text-[10px] md:text-xs text-c-dim uppercase tracking-widest border border-c-badge rounded-full px-2 md:px-3 py-1 whitespace-nowrap">Dec 18 – Dec 20</span>
       </div>
       <div class="bg-c-seg rounded-2xl p-4 md:p-6">
         
-      <div class="relative pl-6 pb-4 js-leg" data-depart-date="2026-12-17" data-dot-kind="trip" data-sort-key="2026-12-17T08:29">
+      <div class="relative pl-6 pb-4 js-leg" data-depart-date="2026-12-18" data-dot-kind="trip" data-sort-key="2026-12-18T08:29">
         <div class="absolute left-[3px] top-4 bottom-0 w-0.5 bg-c-line js-leg-line "></div>
         <div class="absolute left-0 top-2 w-2 h-2 rounded-full js-leg-dot bg-blue-500 shadow-[0_0_8px_rgba(59,130,246,0.5)]"></div>
         
-    <article class="card rounded-2xl overflow-hidden shadow-lg transition hover:shadow-xl group js-flight-card " data-depart-date="2026-12-17" data-sort-key="2026-12-17T08:29">
+    <article class="card rounded-2xl overflow-hidden shadow-lg transition hover:shadow-xl group js-flight-card " data-depart-date="2026-12-18" data-sort-key="2026-12-18T08:29">
       <div class="p-4 md:p-6 relative overflow-hidden">
-        <div class="js-next-pill absolute top-0 right-0 bg-blue-500 text-white text-[10px] font-bold px-3 py-1 rounded-bl-xl uppercase tracking-wider hidden">Next Up</div>
+        <div class="js-next-pill absolute top-0 right-0 bg-blue-500 text-white text-[10px] font-bold px-3 py-1 rounded-bl-xl uppercase tracking-wider ">Next Up</div>
         <div class="js-completed-pill absolute top-0 right-0 text-c-dim text-[10px] font-bold px-3 py-1 uppercase tracking-wider hidden">Completed</div>
 
         <div class="flex items-start gap-3 mb-4">
@@ -242,18 +98,18 @@
             <div class="flex justify-between items-start gap-2">
               <div class="min-w-0">
                 <h2 class="text-base md:text-lg font-bold text-c-text leading-tight">JFK <span class="text-c-dim mx-1">&#9992;</span> SJD</h2>
-                <button onclick="navigator.clipboard.writeText('KXONVC');this.querySelector('.copied').style.display='inline';this.querySelector('.label').style.display='none';setTimeout(()=>{this.querySelector('.copied').style.display='none';this.querySelector('.label').style.display='inline'},1500)" class="text-blue-500 text-sm font-medium hover:underline cursor-pointer transition inline-flex items-center gap-1">
-        <span class="label">JetBlue Airways &bull; KXONVC</span>
+                <button onclick="navigator.clipboard.writeText('IRCUWS');this.querySelector('.copied').style.display='inline';this.querySelector('.label').style.display='none';setTimeout(()=>{this.querySelector('.copied').style.display='none';this.querySelector('.label').style.display='inline'},1500)" class="text-blue-500 text-sm font-medium hover:underline cursor-pointer transition inline-flex items-center gap-1">
+        <span class="label">JetBlue Airways &bull; IRCUWS</span>
         <span class="copied text-green-500" style="display:none">Copied!</span>
         <svg class="w-3.5 h-3.5 opacity-40" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
        </button>
               </div>
               <div class="text-right shrink-0">
-                <div class="text-lg md:text-2xl font-bold text-c-text whitespace-nowrap">Thu, Dec 17</div>
-                <div class="js-relative-time text-xs font-mono mt-0.5 text-yellow-500">in 11 days</div>
+                <div class="text-lg md:text-2xl font-bold text-c-text whitespace-nowrap">Fri, Dec 18</div>
+                <div class="js-relative-time text-xs font-mono mt-0.5 text-yellow-500">in 4 days</div>
               </div>
             </div>
-            <div class="mt-1"><span class="text-xs text-c-muted font-mono ml-2">4h 16m total</span></div>
+            <div class="mt-1"><span class="text-xs text-c-muted font-mono ml-2">6h 16m total</span></div>
           </div>
         </div>
 
@@ -292,18 +148,18 @@
             <div class="flex justify-between items-start gap-2">
               <div class="min-w-0">
                 <h2 class="text-base md:text-lg font-bold text-c-text leading-tight">SJD <span class="text-c-dim mx-1">&#9992;</span> JFK</h2>
-                <button onclick="navigator.clipboard.writeText('KXONVC');this.querySelector('.copied').style.display='inline';this.querySelector('.label').style.display='none';setTimeout(()=>{this.querySelector('.copied').style.display='none';this.querySelector('.label').style.display='inline'},1500)" class="text-blue-500 text-sm font-medium hover:underline cursor-pointer transition inline-flex items-center gap-1">
-        <span class="label">JetBlue Airways &bull; KXONVC</span>
+                <button onclick="navigator.clipboard.writeText('IRCUWS');this.querySelector('.copied').style.display='inline';this.querySelector('.label').style.display='none';setTimeout(()=>{this.querySelector('.copied').style.display='none';this.querySelector('.label').style.display='inline'},1500)" class="text-blue-500 text-sm font-medium hover:underline cursor-pointer transition inline-flex items-center gap-1">
+        <span class="label">JetBlue Airways &bull; IRCUWS</span>
         <span class="copied text-green-500" style="display:none">Copied!</span>
         <svg class="w-3.5 h-3.5 opacity-40" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
        </button>
               </div>
               <div class="text-right shrink-0">
                 <div class="text-lg md:text-2xl font-bold text-c-text whitespace-nowrap">Sun, Dec 20</div>
-                <div class="js-relative-time text-xs font-mono mt-0.5 text-yellow-500">in 14 days</div>
+                <div class="js-relative-time text-xs font-mono mt-0.5 text-yellow-500">in 6 days</div>
               </div>
             </div>
-            <div class="mt-1"><span class="text-xs text-c-muted font-mono ml-2">7h 25m total</span></div>
+            <div class="mt-1"><span class="text-xs text-c-muted font-mono ml-2">5h 25m total</span></div>
           </div>
         </div>
 
@@ -364,7 +220,7 @@
               </div>
               <div class="text-right shrink-0">
                 <div class="text-lg md:text-2xl font-bold text-c-text whitespace-nowrap">Thu, Feb 11</div>
-                <div class="js-relative-time text-xs font-mono mt-0.5 text-green-500">in 67 days</div>
+                <div class="js-relative-time text-xs font-mono mt-0.5 text-green-500">in 59 days</div>
               </div>
             </div>
             <div class="mt-1"><span class="text-xs text-c-muted font-mono ml-2">1h 20m total</span></div>
@@ -414,7 +270,7 @@
               </div>
               <div class="text-right shrink-0">
                 <div class="text-lg md:text-2xl font-bold text-c-text whitespace-nowrap">Mon, Feb 15</div>
-                <div class="js-relative-time text-xs font-mono mt-0.5 text-green-500">in 71 days</div>
+                <div class="js-relative-time text-xs font-mono mt-0.5 text-green-500">in 63 days</div>
               </div>
             </div>
             <div class="mt-1"><span class="text-xs text-c-muted font-mono ml-2">11h 15m total</span></div>
@@ -491,7 +347,7 @@
               </div>
               <div class="text-right shrink-0">
                 <div class="text-lg md:text-2xl font-bold text-c-text whitespace-nowrap">Mon, Feb 15</div>
-                <div class="js-relative-time text-xs font-mono mt-0.5 text-green-500">in 71 days</div>
+                <div class="js-relative-time text-xs font-mono mt-0.5 text-green-500">in 63 days</div>
               </div>
             </div>
             <div class="mt-1"><span class="text-xs text-c-muted font-mono ml-2">17h 15m total</span></div>
@@ -549,7 +405,7 @@
         <svg class="w-4 h-4 transition-transform group-open/past:rotate-90" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
         </svg>
-        Past flights <span id="past-count" class="text-xs opacity-60">(12 trips)</span>
+        Past flights <span id="past-count" class="text-xs opacity-60">(13 trips)</span>
       </summary>
       <div class="mt-4 opacity-60">
         <div id="past-trips">
@@ -587,7 +443,7 @@
               </div>
               <div class="text-right shrink-0">
                 <div class="text-lg md:text-2xl font-bold text-c-text whitespace-nowrap">Sun, Feb 22</div>
-                <div class="js-relative-time text-xs font-mono mt-0.5 text-c-dim">287 days ago</div>
+                <div class="js-relative-time text-xs font-mono mt-0.5 text-c-dim">295 days ago</div>
               </div>
             </div>
             
@@ -652,7 +508,7 @@
               </div>
               <div class="text-right shrink-0">
                 <div class="text-lg md:text-2xl font-bold text-c-text whitespace-nowrap">Wed, Feb 25</div>
-                <div class="js-relative-time text-xs font-mono mt-0.5 text-c-dim">284 days ago</div>
+                <div class="js-relative-time text-xs font-mono mt-0.5 text-c-dim">292 days ago</div>
               </div>
             </div>
             
@@ -736,7 +592,7 @@
               </div>
               <div class="text-right shrink-0">
                 <div class="text-lg md:text-2xl font-bold text-c-text whitespace-nowrap">Mon, Mar 9</div>
-                <div class="js-relative-time text-xs font-mono mt-0.5 text-c-dim">272 days ago</div>
+                <div class="js-relative-time text-xs font-mono mt-0.5 text-c-dim">280 days ago</div>
               </div>
             </div>
             
@@ -827,7 +683,7 @@
               </div>
               <div class="text-right shrink-0">
                 <div class="text-lg md:text-2xl font-bold text-c-text whitespace-nowrap">Wed, Mar 11</div>
-                <div class="js-relative-time text-xs font-mono mt-0.5 text-c-dim">270 days ago</div>
+                <div class="js-relative-time text-xs font-mono mt-0.5 text-c-dim">278 days ago</div>
               </div>
             </div>
             
@@ -892,7 +748,7 @@
               </div>
               <div class="text-right shrink-0">
                 <div class="text-lg md:text-2xl font-bold text-c-text whitespace-nowrap">Sat, Mar 21</div>
-                <div class="js-relative-time text-xs font-mono mt-0.5 text-c-dim">260 days ago</div>
+                <div class="js-relative-time text-xs font-mono mt-0.5 text-c-dim">268 days ago</div>
               </div>
             </div>
             
@@ -971,7 +827,7 @@
               </div>
               <div class="text-right shrink-0">
                 <div class="text-lg md:text-2xl font-bold text-c-text whitespace-nowrap">Fri, Mar 27</div>
-                <div class="js-relative-time text-xs font-mono mt-0.5 text-c-dim">254 days ago</div>
+                <div class="js-relative-time text-xs font-mono mt-0.5 text-c-dim">262 days ago</div>
               </div>
             </div>
             
@@ -1021,7 +877,7 @@
               </div>
               <div class="text-right shrink-0">
                 <div class="text-lg md:text-2xl font-bold text-c-text whitespace-nowrap">Wed, Apr 1</div>
-                <div class="js-relative-time text-xs font-mono mt-0.5 text-c-dim">249 days ago</div>
+                <div class="js-relative-time text-xs font-mono mt-0.5 text-c-dim">257 days ago</div>
               </div>
             </div>
             
@@ -1071,7 +927,7 @@
               </div>
               <div class="text-right shrink-0">
                 <div class="text-lg md:text-2xl font-bold text-c-text whitespace-nowrap">Sat, Apr 4</div>
-                <div class="js-relative-time text-xs font-mono mt-0.5 text-c-dim">246 days ago</div>
+                <div class="js-relative-time text-xs font-mono mt-0.5 text-c-dim">254 days ago</div>
               </div>
             </div>
             
@@ -1135,7 +991,7 @@
               </div>
               <div class="text-right shrink-0">
                 <div class="text-lg md:text-2xl font-bold text-c-text whitespace-nowrap">Thu, Jun 4</div>
-                <div class="js-relative-time text-xs font-mono mt-0.5 text-c-dim">185 days ago</div>
+                <div class="js-relative-time text-xs font-mono mt-0.5 text-c-dim">193 days ago</div>
               </div>
             </div>
             
@@ -1185,7 +1041,7 @@
               </div>
               <div class="text-right shrink-0">
                 <div class="text-lg md:text-2xl font-bold text-c-text whitespace-nowrap">Sun, Jun 7</div>
-                <div class="js-relative-time text-xs font-mono mt-0.5 text-c-dim">182 days ago</div>
+                <div class="js-relative-time text-xs font-mono mt-0.5 text-c-dim">190 days ago</div>
               </div>
             </div>
             
@@ -1249,7 +1105,7 @@
               </div>
               <div class="text-right shrink-0">
                 <div class="text-lg md:text-2xl font-bold text-c-text whitespace-nowrap">Sat, Jul 25</div>
-                <div class="js-relative-time text-xs font-mono mt-0.5 text-c-dim">134 days ago</div>
+                <div class="js-relative-time text-xs font-mono mt-0.5 text-c-dim">142 days ago</div>
               </div>
             </div>
             
@@ -1299,7 +1155,7 @@
               </div>
               <div class="text-right shrink-0">
                 <div class="text-lg md:text-2xl font-bold text-c-text whitespace-nowrap">Wed, Jul 29</div>
-                <div class="js-relative-time text-xs font-mono mt-0.5 text-c-dim">130 days ago</div>
+                <div class="js-relative-time text-xs font-mono mt-0.5 text-c-dim">138 days ago</div>
               </div>
             </div>
             
@@ -1363,7 +1219,7 @@
               </div>
               <div class="text-right shrink-0">
                 <div class="text-lg md:text-2xl font-bold text-c-text whitespace-nowrap">Fri, Sep 4</div>
-                <div class="js-relative-time text-xs font-mono mt-0.5 text-c-dim">93 days ago</div>
+                <div class="js-relative-time text-xs font-mono mt-0.5 text-c-dim">101 days ago</div>
               </div>
             </div>
             
@@ -1413,7 +1269,7 @@
               </div>
               <div class="text-right shrink-0">
                 <div class="text-lg md:text-2xl font-bold text-c-text whitespace-nowrap">Mon, Sep 7</div>
-                <div class="js-relative-time text-xs font-mono mt-0.5 text-c-dim">90 days ago</div>
+                <div class="js-relative-time text-xs font-mono mt-0.5 text-c-dim">98 days ago</div>
               </div>
             </div>
             
@@ -1477,7 +1333,7 @@
               </div>
               <div class="text-right shrink-0">
                 <div class="text-lg md:text-2xl font-bold text-c-text whitespace-nowrap">Fri, Sep 25</div>
-                <div class="js-relative-time text-xs font-mono mt-0.5 text-c-dim">72 days ago</div>
+                <div class="js-relative-time text-xs font-mono mt-0.5 text-c-dim">80 days ago</div>
               </div>
             </div>
             
@@ -1553,7 +1409,7 @@
               </div>
               <div class="text-right shrink-0">
                 <div class="text-lg md:text-2xl font-bold text-c-text whitespace-nowrap">Sat, Sep 26</div>
-                <div class="js-relative-time text-xs font-mono mt-0.5 text-c-dim">71 days ago</div>
+                <div class="js-relative-time text-xs font-mono mt-0.5 text-c-dim">79 days ago</div>
               </div>
             </div>
             
@@ -1644,7 +1500,7 @@
               </div>
               <div class="text-right shrink-0">
                 <div class="text-lg md:text-2xl font-bold text-c-text whitespace-nowrap">Wed, Sep 30</div>
-                <div class="js-relative-time text-xs font-mono mt-0.5 text-c-dim">67 days ago</div>
+                <div class="js-relative-time text-xs font-mono mt-0.5 text-c-dim">75 days ago</div>
               </div>
             </div>
             
@@ -1709,7 +1565,7 @@
               </div>
               <div class="text-right shrink-0">
                 <div class="text-lg md:text-2xl font-bold text-c-text whitespace-nowrap">Sat, Oct 3</div>
-                <div class="js-relative-time text-xs font-mono mt-0.5 text-c-dim">64 days ago</div>
+                <div class="js-relative-time text-xs font-mono mt-0.5 text-c-dim">72 days ago</div>
               </div>
             </div>
             
@@ -1773,7 +1629,7 @@
               </div>
               <div class="text-right shrink-0">
                 <div class="text-lg md:text-2xl font-bold text-c-text whitespace-nowrap">Fri, Oct 23</div>
-                <div class="js-relative-time text-xs font-mono mt-0.5 text-c-dim">44 days ago</div>
+                <div class="js-relative-time text-xs font-mono mt-0.5 text-c-dim">52 days ago</div>
               </div>
             </div>
             
@@ -1823,7 +1679,7 @@
               </div>
               <div class="text-right shrink-0">
                 <div class="text-lg md:text-2xl font-bold text-c-text whitespace-nowrap">Sun, Oct 25</div>
-                <div class="js-relative-time text-xs font-mono mt-0.5 text-c-dim">42 days ago</div>
+                <div class="js-relative-time text-xs font-mono mt-0.5 text-c-dim">50 days ago</div>
               </div>
             </div>
             
@@ -1841,6 +1697,150 @@
         </div>
         <div class="text-xs md:text-sm text-c-muted whitespace-nowrap">
           5:00p - 9:29p
+        </div>
+      </div>
+        </div>
+
+        
+      </div>
+    </article>
+  
+      </div>
+        
+      </div>
+    </section>
+  
+    <section class="mb-10 js-trip" data-last-date="2026-12-12" data-sort-key="2026-11-26T18:00">
+      <div class="sticky top-0 z-10 backdrop-blur-md bg-c-sticky border-b border-c-line py-3 md:py-4 mb-4 md:mb-6 -mx-4 px-4 flex justify-between items-baseline gap-2">
+        <div class="flex items-baseline flex-wrap gap-y-1">
+          <h2 class="text-xl md:text-2xl font-bold tracking-tight text-c-text uppercase">DEL</h2>
+          <span class="js-trip-done text-[10px] font-bold uppercase tracking-wider text-c-dim border border-c-badge rounded-full px-2 py-0.5 ml-3 ">Done</span><span class="text-xs text-c-muted ml-2">16 nights</span>
+        </div>
+        <span class="font-mono text-[10px] md:text-xs text-c-dim uppercase tracking-widest border border-c-badge rounded-full px-2 md:px-3 py-1 whitespace-nowrap">Nov 26 – Dec 12</span>
+      </div>
+      <div class="bg-c-seg rounded-2xl p-4 md:p-6">
+        
+      <div class="relative pl-6 pb-4 js-leg" data-depart-date="2026-11-26" data-dot-kind="trip" data-sort-key="2026-11-26T18:00">
+        <div class="absolute left-[3px] top-4 bottom-0 w-0.5 bg-c-line js-leg-line "></div>
+        <div class="absolute left-0 top-2 w-2 h-2 rounded-full js-leg-dot bg-gray-400"></div>
+        
+    <article class="card rounded-2xl overflow-hidden shadow-lg transition hover:shadow-xl group js-flight-card opacity-70" data-depart-date="2026-11-26" data-sort-key="2026-11-26T18:00">
+      <div class="p-4 md:p-6 relative overflow-hidden">
+        <div class="js-next-pill absolute top-0 right-0 bg-blue-500 text-white text-[10px] font-bold px-3 py-1 rounded-bl-xl uppercase tracking-wider hidden">Next Up</div>
+        <div class="js-completed-pill absolute top-0 right-0 text-c-dim text-[10px] font-bold px-3 py-1 uppercase tracking-wider ">Completed</div>
+
+        <div class="flex items-start gap-3 mb-4">
+          <div class="w-9 h-9 md:w-10 md:h-10 rounded-full bg-red-700 flex items-center justify-center text-white font-bold text-lg shadow-lg shrink-0">D</div>
+          <div class="flex-1 min-w-0">
+            <div class="flex justify-between items-start gap-2">
+              <div class="min-w-0">
+                <h2 class="text-base md:text-lg font-bold text-c-text leading-tight">JFK <span class="text-c-dim mx-1">&#9992;</span> DEL</h2>
+                <button onclick="navigator.clipboard.writeText('HX8VFV');this.querySelector('.copied').style.display='inline';this.querySelector('.label').style.display='none';setTimeout(()=>{this.querySelector('.copied').style.display='none';this.querySelector('.label').style.display='inline'},1500)" class="text-blue-500 text-sm font-medium hover:underline cursor-pointer transition inline-flex items-center gap-1">
+        <span class="label">Delta Air Lines &bull; HX8VFV</span>
+        <span class="copied text-green-500" style="display:none">Copied!</span>
+        <svg class="w-3.5 h-3.5 opacity-40" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+       </button>
+              </div>
+              <div class="text-right shrink-0">
+                <div class="text-lg md:text-2xl font-bold text-c-text whitespace-nowrap">Thu, Nov 26</div>
+                <div class="js-relative-time text-xs font-mono mt-0.5 text-c-dim">18 days ago</div>
+              </div>
+            </div>
+            
+          </div>
+        </div>
+
+        <div class="bg-c-seg rounded-xl p-2.5 md:p-4">
+          
+      <div class="flex items-center justify-between gap-2 py-2 border-b border-c-seg last:border-0">
+        <div class="flex items-center gap-2 min-w-0">
+          <div class="text-xs font-mono text-c-muted bg-c-bg2 px-1.5 py-0.5 rounded">5994</div>
+          <span class="font-bold text-c-text">JFK</span>
+          <span class="text-c-dim">&rarr;</span>
+          <span class="font-bold text-c-text">LHR</span>
+        </div>
+        <div class="text-xs md:text-sm text-c-muted whitespace-nowrap">
+          6:00p - 6:20a
+        </div>
+      </div>
+          <div class="flex items-center gap-2 py-1.5 pl-2">
+            <svg class="w-3 h-3 text-c-dim" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            <span class="text-xs font-mono text-c-dim">12h 30m layover at LHR</span>
+          </div>
+      <div class="flex items-center justify-between gap-2 py-2 border-b border-c-seg last:border-0">
+        <div class="flex items-center gap-2 min-w-0">
+          <div class="text-xs font-mono text-c-muted bg-c-bg2 px-1.5 py-0.5 rounded">5947</div>
+          <span class="font-bold text-c-text">LHR</span>
+          <span class="text-c-dim">&rarr;</span>
+          <span class="font-bold text-c-text">DEL</span>
+        </div>
+        <div class="text-xs md:text-sm text-c-muted whitespace-nowrap">
+          6:50p - 9:00a
+        </div>
+      </div>
+        </div>
+
+        
+      </div>
+    </article>
+  
+      </div>
+      <div class="relative pl-6 pb-4 js-leg" data-depart-date="2026-12-12" data-dot-kind="trip" data-sort-key="2026-12-12T05:10">
+        <div class="absolute left-[3px] top-4 bottom-0 w-0.5 bg-c-line js-leg-line hidden"></div>
+        <div class="absolute left-0 top-2 w-2 h-2 rounded-full js-leg-dot bg-gray-400"></div>
+        
+    <article class="card rounded-2xl overflow-hidden shadow-lg transition hover:shadow-xl group js-flight-card opacity-70" data-depart-date="2026-12-12" data-sort-key="2026-12-12T05:10">
+      <div class="p-4 md:p-6 relative overflow-hidden">
+        <div class="js-next-pill absolute top-0 right-0 bg-blue-500 text-white text-[10px] font-bold px-3 py-1 rounded-bl-xl uppercase tracking-wider hidden">Next Up</div>
+        <div class="js-completed-pill absolute top-0 right-0 text-c-dim text-[10px] font-bold px-3 py-1 uppercase tracking-wider ">Completed</div>
+
+        <div class="flex items-start gap-3 mb-4">
+          <div class="w-9 h-9 md:w-10 md:h-10 rounded-full bg-red-700 flex items-center justify-center text-white font-bold text-lg shadow-lg shrink-0">D</div>
+          <div class="flex-1 min-w-0">
+            <div class="flex justify-between items-start gap-2">
+              <div class="min-w-0">
+                <h2 class="text-base md:text-lg font-bold text-c-text leading-tight">DEL <span class="text-c-dim mx-1">&#9992;</span> JFK</h2>
+                <button onclick="navigator.clipboard.writeText('HX8VFV');this.querySelector('.copied').style.display='inline';this.querySelector('.label').style.display='none';setTimeout(()=>{this.querySelector('.copied').style.display='none';this.querySelector('.label').style.display='inline'},1500)" class="text-blue-500 text-sm font-medium hover:underline cursor-pointer transition inline-flex items-center gap-1">
+        <span class="label">Delta Air Lines &bull; HX8VFV</span>
+        <span class="copied text-green-500" style="display:none">Copied!</span>
+        <svg class="w-3.5 h-3.5 opacity-40" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+       </button>
+              </div>
+              <div class="text-right shrink-0">
+                <div class="text-lg md:text-2xl font-bold text-c-text whitespace-nowrap">Sat, Dec 12</div>
+                <div class="js-relative-time text-xs font-mono mt-0.5 text-c-dim">2 days ago</div>
+              </div>
+            </div>
+            
+          </div>
+        </div>
+
+        <div class="bg-c-seg rounded-xl p-2.5 md:p-4">
+          
+      <div class="flex items-center justify-between gap-2 py-2 border-b border-c-seg last:border-0">
+        <div class="flex items-center gap-2 min-w-0">
+          <div class="text-xs font-mono text-c-muted bg-c-bg2 px-1.5 py-0.5 rounded">8337</div>
+          <span class="font-bold text-c-text">DEL</span>
+          <span class="text-c-dim">&rarr;</span>
+          <span class="font-bold text-c-text">CDG</span>
+        </div>
+        <div class="text-xs md:text-sm text-c-muted whitespace-nowrap">
+          5:10a - 10:20a
+        </div>
+      </div>
+          <div class="flex items-center gap-2 py-1.5 pl-2">
+            <svg class="w-3 h-3 text-c-dim" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            <span class="text-xs font-mono text-c-dim">3h 10m layover at CDG</span>
+          </div>
+      <div class="flex items-center justify-between gap-2 py-2 border-b border-c-seg last:border-0">
+        <div class="flex items-center gap-2 min-w-0">
+          <div class="text-xs font-mono text-c-muted bg-c-bg2 px-1.5 py-0.5 rounded">8745</div>
+          <span class="font-bold text-c-text">CDG</span>
+          <span class="text-c-dim">&rarr;</span>
+          <span class="font-bold text-c-text">JFK</span>
+        </div>
+        <div class="text-xs md:text-sm text-c-muted whitespace-nowrap">
+          1:30p - 4:00p
         </div>
       </div>
         </div>
@@ -1885,7 +1885,7 @@
               </div>
               <div class="text-right shrink-0">
                 <div class="text-lg md:text-2xl font-bold text-c-text whitespace-nowrap">Sun, Oct 4</div>
-                <div class="js-relative-time text-xs font-mono mt-0.5 text-c-dim">63 days ago</div>
+                <div class="js-relative-time text-xs font-mono mt-0.5 text-c-dim">71 days ago</div>
               </div>
             </div>
             

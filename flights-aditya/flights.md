@@ -1,7 +1,7 @@
 # Flight Tracker
 
 _Auto-updated from forwarded emails._
-_Last updated: 12/6/2026, 11:49:56 PM ET_
+_Last updated: 12/14/2026, 7:47:30 PM ET_
 
 ## Upcoming flights
 
@@ -240,24 +240,24 @@ _Last updated: 12/6/2026, 11:49:56 PM ET_
 - Source email: Fwd: Your Flight Receipt - ADITYA SOOD 26NOV26
 - Source count: 2 email(s)
 
-### Thu, Dec 17, 2026 — JetBlue Airways (KXONVC)
+### Fri, Dec 18, 2026 — JetBlue Airways (IRCUWS)
 - Route: **JFK → SJD**
 - Passenger: Aditya Sood
 - Segments:
-  - Thu, Dec 17, 2026 — B6939: JFK 8:29am → SJD 12:45pm
+  - Fri, Dec 18, 2026 — B6939: JFK 8:29am → SJD 12:45pm
 - Live status: https://www.flightaware.com/live/flight/JBU939
-- Notes: Departs JFK Terminal 5. Main Base fare.
-- Source email: JetBlue booking confirmation for ADITYA  SOOD - KXONVC
+- Notes: Departs JFK Terminal 5. Main Base fare. Round trip total $708.14, paid with JetBlue Travel Credit. Replaces KXONVC, canceled December 5.
+- Source email: JetBlue booking confirmation for ADITYA  SOOD - IRCUWS
 - Source count: 1 email(s)
 
-### Sun, Dec 20, 2026 — JetBlue Airways (KXONVC)
+### Sun, Dec 20, 2026 — JetBlue Airways (IRCUWS)
 - Route: **SJD → JFK**
 - Passenger: Aditya Sood
 - Segments:
   - Sun, Dec 20, 2026 — B6938: SJD 2:05pm → JFK 9:30pm
 - Live status: https://www.flightaware.com/live/flight/JBU938
-- Notes: Departs SJD Terminal 2. Main Base fare.
-- Source email: JetBlue booking confirmation for ADITYA  SOOD - KXONVC
+- Notes: Departs SJD Terminal 2. Main Base fare. Return leg of the replacement booking; KXONVC was canceled December 5.
+- Source email: JetBlue booking confirmation for ADITYA  SOOD - IRCUWS
 - Source count: 1 email(s)
 
 ### Thu, Feb 11, 2027 — American Airlines (KGXIPS)
@@ -299,7 +299,7 @@ _Last updated: 12/6/2026, 11:49:56 PM ET_
 - JFK ↔ DEL: Fri, Sep 25, 2026 JFK→DEL (OUXMOV) + Sat, Oct 3, 2026 DEL→JFK (WQPZZY)
 - LGA ↔ FCA: Wed, Sep 30, 2026 LGA→FCA (HUTKJH) + Sun, Oct 4, 2026 FCA→LGA (HUTKJH)
 - LGA ↔ OKC: Fri, Oct 23, 2026 LGA→OKC (IPAKBF) + Sun, Oct 25, 2026 OKC→LGA (IPAKBF)
-- JFK ↔ SJD: Thu, Dec 17, 2026 JFK→SJD (KXONVC) + Sun, Dec 20, 2026 SJD→JFK (KXONVC)
+- JFK ↔ SJD: Fri, Dec 18, 2026 JFK→SJD (IRCUWS) + Sun, Dec 20, 2026 SJD→JFK (IRCUWS)
 
 ## Flights without a detected return leg
 
