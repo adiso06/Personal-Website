@@ -1,18 +1,9 @@
 # Flight Tracker
 
 _Auto-updated from forwarded emails._
-_Last updated: 12/14/2026, 11:55:22 PM ET_
+_Last updated: 12/14/2026, 11:59:38 PM ET_
 
 ## Upcoming flights
-
-### Fri, Oct 15, 2021 — Delta Air Lines (HQRIUU)
-- Route: **ATL → BOS**
-- Passenger: Aditya Sood
-- Segments:
-  - Fri, Oct 15, 2021 — 413: ATL 9:15 PM → BOS 11:46 PM
-- Notes: Historical flight alert.
-- Source email: Alert - Flight to Boston (DL 413)
-- Source count: 1 email(s)
 
 ### Sun, Feb 22, 2026 — Southwest Airlines (AYQR8B)
 - Route: **LGA → ONT**
@@ -312,7 +303,6 @@ _Last updated: 12/14/2026, 11:55:22 PM ET_
 
 ## Flights without a detected return leg
 
-- Fri, Oct 15, 2021: ATL→BOS (HQRIUU)
 - Mon, Mar 9, 2026: LGA→SNA (AE6LOI)
 - Wed, Mar 11, 2026: JFK→ONT (MANUAL)
 - Sat, Mar 21, 2026: ONT→EWR (CHWBQM)
