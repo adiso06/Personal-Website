@@ -1,7 +1,7 @@
 # Flight Tracker
 
 _Auto-updated from forwarded emails._
-_Last updated: 12/14/2026, 11:59:38 PM ET_
+_Last updated: 12/18/2026, 4:57:20 AM ET_
 
 ## Upcoming flights
 
@@ -247,8 +247,8 @@ _Last updated: 12/14/2026, 11:59:38 PM ET_
   - Fri, Dec 18, 2026 — B6939: JFK 8:29am → SJD 12:45pm
 - Live status: https://www.flightaware.com/live/flight/JBU939
 - Notes: Departs JFK Terminal 5. Main Base fare. Round trip total $708.14, paid with JetBlue Travel Credit. Replaces KXONVC, canceled December 5.
-- Source email: JetBlue booking confirmation for ADITYA  SOOD - IRCUWS
-- Source count: 1 email(s)
+- Source email: Your gate has changed. Su puerta de embarque ha cambiado.
+- Source count: 2 email(s)
 
 ### Sun, Dec 20, 2026 — JetBlue Airways (IRCUWS)
 - Route: **SJD → JFK**
